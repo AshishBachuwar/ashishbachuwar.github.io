@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ashish Bachuwar | Senior Data Engineer</title>
+<meta name="description" content="Senior Data Engineer with 9+ years of experience. Data pipelines, AI systems and program delivery, from design to launch.">
+<link rel="canonical" href="https://ashishbachuwar.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ashishbachuwar.github.io/">
+<meta property="og:title" content="Ashish Bachuwar | Senior Data Engineer">
+<meta property="og:description" content="Senior Data Engineer with 9+ years of experience. Data pipelines, AI systems and program delivery, from design to launch.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f45e0'/%3E%3Ccircle cx='10' cy='16' r='3.5' fill='%23fff'/%3E%3Ccircle cx='22' cy='16' r='3.5' fill='%23ffb093'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#0e1122);--ink:light-dark(#10142b,#eef0fb);--soft:light-dark(#565c78,#a9b0cf);--line:light-dark(#d9dce8,#30365a);
+--blue:light-dark(#1f45e0,#9db1ff);--field:light-dark(#1f45e0,#1a349f);--peach:light-dark(#ffe9df,#2b1f2c);--warm:light-dark(#c8431c,#ffb093);--pale:light-dark(#c9cede,#454c74)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:63px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Geist,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}ul,ol{margin:0;padding:0;list-style:none}
+h1{font-weight:700;font-size:clamp(36px,6.3vw,86px);line-height:1;letter-spacing:-.05em}
+h2{font-weight:600;font-size:clamp(34px,4.4vw,56px);line-height:1.04;letter-spacing:-.035em;text-wrap:balance}
+h3{font-weight:600;font-size:clamp(20px,1.8vw,24px);line-height:1.2;letter-spacing:-.02em;text-wrap:balance}
+p{max-width:62ch}a{color:inherit;text-underline-offset:4px}
+button{font:inherit;color:inherit;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.band{padding:clamp(56px,7.5vw,112px) max(5vw,18px)}.in{max-width:1240px;margin:auto}
+.soft{color:var(--soft)}.small{font-size:15px}
+.field{background:var(--field);color:#fff}
+.peach{background:var(--peach)}
+.fig{font-weight:600;font-size:clamp(38px,4.4vw,58px);line-height:1;letter-spacing:-.045em;font-variant-numeric:tabular-nums}
+.head{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px clamp(28px,5vw,80px);align-items:end;margin-bottom:clamp(32px,4.5vw,64px)}
+.head p{font-size:18px}
+
+header{position:sticky;top:0;z-index:9;padding:0 max(5vw,18px)}
+header .in{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;min-height:64px;gap:20px}
+header div div{display:flex;gap:clamp(14px,2vw,28px)}header div div:last-child{justify-content:end}
+header a{text-decoration:none;line-height:44px;font-size:16px;white-space:nowrap}header a:hover{text-decoration:underline}
+#nm{font-weight:700;font-size:21px;letter-spacing:-.03em;opacity:0;visibility:hidden;translate:0 8px;transition:.25s}
+.past #nm{opacity:1;visibility:visible;translate:0 0}
+
+.hero{padding-top:clamp(12px,2vw,28px);padding-bottom:clamp(36px,4vw,60px)}
+.who{text-align:center}.who p{margin:clamp(14px,1.6vw,22px) auto 0;font-size:clamp(18px,1.7vw,22px);line-height:1.45;max-width:none;text-wrap:balance}.who b{font-weight:600}
+.stage{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);gap:24px clamp(28px,4.5vw,72px);align-items:center;margin-top:clamp(30px,4vw,56px)}
+#val{font-weight:600;font-size:clamp(48px,6.2vw,88px);line-height:1;letter-spacing:-.05em;font-variant-numeric:tabular-nums;margin:10px 0 20px;white-space:nowrap}
+#lab{font-weight:500;font-size:18px}#txt{margin-top:18px;min-height:4.7em}
+.seg{display:inline-flex;border:1.5px solid #fff;border-radius:99px;padding:3px}
+.seg button{border:0;background:none;border-radius:99px;min-height:44px;padding:0 20px;font-weight:500;color:#fff;transition:background .2s}
+.seg [aria-pressed=true]{background:#fff;color:#16309e}
+#dots{display:block;width:100%;height:clamp(150px,19vw,240px);touch-action:pan-y}
+#unit{margin-top:10px;max-width:none;min-height:1.6em;font-size:15px}
+#tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0 18px;margin-top:clamp(22px,2.6vw,36px)}
+#tabs button{position:relative;border:0;border-top:2px solid #ffffff59;background:none;color:#fff;text-align:left;display:flex;flex-direction:column;justify-content:start;padding:12px 0 6px;line-height:1.3;font-size:15px}
+#tabs b{display:block;font-weight:600;font-size:16px}#tabs button:hover,#tabs [aria-pressed=true]{border-color:#fff}
+#tabs i{position:absolute;left:0;top:-4px;height:6px;width:0;background:#fff}
+#tabs [aria-pressed=true] i{width:100%}
+#tour{border:0;background:none;color:#fff;text-decoration:underline;text-underline-offset:4px;min-height:44px;padding:0;margin-top:6px;font-size:15px}
+
+#flow{display:block;width:100%;height:clamp(120px,15vw,190px)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(18px,2.6vw,40px)}
+.steps li{border-top:3px solid var(--line);padding:20px 0 0;transition:border-color .25s}
+.steps li:hover,.steps li.on{border-color:var(--blue)}
+.steps span{color:var(--blue);font-weight:600}.steps h3{margin:6px 0 10px}.steps .tool{margin-top:12px;font-weight:500;font-size:15px}
+
+.demo{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(20px,2.4vw,32px)}
+.pan{border:1.5px solid var(--line);border-radius:18px;padding:clamp(18px,2.4vw,32px);display:flex;flex-direction:column;gap:12px}
+.go{align-self:start;border:0;border-radius:99px;background:var(--blue);color:var(--bg);min-height:46px;padding:0 22px;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;transition:scale .15s}
+.go:hover{scale:1.03}.go.alt{background:none;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px clamp(18px,2.6vw,40px);margin-top:clamp(36px,4.5vw,60px)}
+.nums p{margin-top:12px}.nums .fig{color:var(--blue)}
+
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(48px,6vw,96px)}
+.two h3{font-size:clamp(24px,2.4vw,32px)}.two h3+p{margin-bottom:28px}
+.tr{padding:20px 0 24px;border-top:1.5px solid light-dark(#efc9b8,#553d4b)}
+.tr>div:first-child{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 14px;font-weight:600}
+.tr b{font-size:clamp(24px,2.4vw,32px);letter-spacing:-.03em;white-space:nowrap}
+.bar{position:relative;height:14px;border-radius:9px;background:light-dark(#fff,#45313f);margin:12px 0 14px;overflow:hidden}
+.bar i{position:absolute;inset:0 auto 0 0;border-radius:9px;width:var(--to);background:var(--blue)}
+.bar u{position:absolute;inset:0 auto 0 0;width:var(--from);border-right:3px solid var(--warm)}
+.wait .bar i{width:var(--from,0%)}.anim .bar i{transition:width 1.3s cubic-bezier(.2,.8,.2,1)}
+.wk{border-radius:0;background:none;-webkit-mask:repeating-linear-gradient(90deg,#000 0 calc(100%/11 - 4px),#0000 0 calc(100%/11));mask:repeating-linear-gradient(90deg,#000 0 calc(100%/11 - 4px),#0000 0 calc(100%/11))}.wk i{border-radius:0}
+.tr p{font-size:16px}
+
+#gantt{position:relative;height:122px;margin-bottom:10px}
+#gantt a{position:absolute;height:34px;border-radius:7px;background:var(--pale);transition:background .2s;}
+#gantt a:hover,#gantt a.on{background:var(--blue)}
+#gantt a{color:light-dark(#10142b,#fff);text-decoration:none;font-size:14px;font-weight:500;line-height:34px;padding:0 10px;overflow:hidden;white-space:nowrap}@media(max-width:520px){#gantt a{padding:0 5px;font-size:13px}}#gantt a:hover,#gantt a.on{color:var(--bg)}
+#gantt span{position:absolute;bottom:0;font-size:14px;color:var(--soft);border-left:1.5px solid var(--line);padding-left:6px;height:122px;display:flex;align-items:end;z-index:-1}
+#gantt{isolation:isolate}
+#exp li{display:grid;grid-template-columns:minmax(150px,.5fr) minmax(0,1fr) minmax(0,1.5fr);gap:6px clamp(20px,3vw,48px);padding:24px 0;border-top:1.5px solid var(--line);transition:border-color .2s}
+#exp li.on{border-color:var(--blue)}#exp li.on h3{color:var(--blue)}#exp h3+div{margin-top:4px}
+dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px clamp(18px,2.6vw,40px);margin:0}
+dt{font-weight:600;font-size:18px}dd{margin:6px 0 0;color:var(--soft)}
+.edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px clamp(28px,5vw,80px);margin-top:clamp(40px,5vw,64px);padding-top:clamp(28px,3vw,40px);border-top:1.5px solid var(--line)}
+.edu h3{margin-bottom:10px}.edu li{margin-top:6px}
+
+footer{text-align:center}footer p{margin:18px auto 0;font-size:19px}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:28px 0 22px}
+footer .go{background:#fff;color:#16309e;min-height:52px;padding:0 28px}footer .alt{background:none;color:#fff}
+@media(max-width:960px){.steps,.nums,dl{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:36px}#tabs{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:14px}.demo{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.stage,.head,.two,#exp li{grid-template-columns:minmax(0,1fr)}
+.stage{gap:18px}#txt{min-height:0}#txt,#lab,#val{text-align:center;margin-inline:auto}.stage>div:first-child{text-align:center}
+header .in{grid-template-columns:auto auto;justify-content:space-between;gap:0 12px;padding:4px 0}#nm{grid-column:1/-1;grid-row:1;text-align:center;font-size:22px;line-height:34px;height:0;transition:height .2s,opacity .2s}.past #nm{height:34px}header{transition:margin .2s}header.past{margin-bottom:-34px}header a{font-size:15px}header div div{gap:12px}.wide{display:none}}
+@media(max-width:520px){.steps,dl,.edu{grid-template-columns:minmax(0,1fr)}#tabs{grid-template-columns:repeat(2,minmax(0,1fr))}#gantt span:nth-of-type(even){visibility:hidden}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.how{border:0;background:none;color:var(--blue);font-weight:600;padding:0;min-height:44px;font-size:16px;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1.5px;text-align:left}.how:hover{text-decoration-thickness:3px}
+.steps li{display:flex;flex-direction:column;align-items:start}.steps .how{margin-top:auto;padding-top:8px}
+.peach .how{color:light-dark(#1a3cc6,#9db1ff)}
+#ivf{display:block;width:100%;height:clamp(250px,27vw,340px);cursor:crosshair;touch-action:pan-y}
+.ctl{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px}.ctl label{display:flex;align-items:center;gap:12px;flex:1 1 260px;font-size:16px;font-weight:500}.ctl input{flex:1;accent-color:var(--blue);height:44px;margin:0}
+.read{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.read b{display:block;font-size:clamp(24px,2.4vw,32px);line-height:1.15;letter-spacing:-.03em;font-variant-numeric:tabular-nums}.read span{font-size:15px;color:var(--soft)}
+.fl{display:grid;gap:0;counter-reset:n}.fl button{position:relative;border:0;background:none;text-align:left;padding:11px 0 11px 30px;min-height:46px;font-weight:500}
+.fl button::before{content:"";position:absolute;left:5px;top:18px;width:11px;height:11px;border-radius:50%;background:var(--bg);box-shadow:0 0 0 2.5px var(--pale);z-index:1;transition:.25s}
+.fl button:not(:last-child)::after{content:"";position:absolute;left:9.5px;top:28px;bottom:-18px;width:2px;background:var(--pale)}
+.fl [aria-pressed=true]{color:var(--blue);font-weight:600}.fl [aria-pressed=true]::before,.fl button:hover::before{background:var(--blue);box-shadow:0 0 0 2.5px var(--blue)}
+.say{border-top:1.5px solid var(--line);padding-top:14px;min-height:7.6em}
+dialog{border:0;padding:0;width:min(1060px,100vw - 24px);max-width:none;max-height:calc(100dvh - 24px);border-radius:20px;background:var(--bg);color:var(--ink);overflow:auto;overscroll-behavior:contain}
+dialog::backdrop{background:#0a0f2bb8}
+.dtop{position:sticky;top:0;z-index:3;background:var(--field);color:#fff;padding:clamp(18px,2.6vw,30px) clamp(18px,3.4vw,44px);display:flex;justify-content:space-between;gap:16px;align-items:start}
+.dtop h2{font-size:clamp(24px,3vw,38px)}.dtop p{margin-top:6px}.dtop button{border:1.5px solid #fff;background:none;color:#fff;border-radius:99px;min-height:44px;padding:0 18px;font-weight:500;flex:none}
+.dbody{padding:clamp(20px,3vw,40px) clamp(18px,3.4vw,44px)}
+.dbody h3{margin-bottom:12px}.dcol{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:32px clamp(24px,4vw,56px);margin-top:clamp(26px,3vw,40px)}
+.dcol li{padding:12px 0;border-top:1.5px solid var(--line)}.dcol dl{display:block}.dcol dt{border-top:1.5px solid var(--line);padding-top:12px;font-size:17px}.dcol dd{margin:4px 0 14px}
+.mem{margin-top:clamp(26px,3vw,40px)}.mem div{display:flex;justify-content:space-between;gap:12px;font-weight:500;margin-top:14px}.mem i{display:block;height:14px;min-width:3px;border-radius:7px;background:var(--blue);margin-top:6px}
+.dfoot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 24px;margin-top:clamp(24px,3vw,40px);padding-top:18px;border-top:1.5px solid var(--line)}.dfoot div{display:flex;gap:10px}
+.tint{background:light-dark(#e6ecff,#161c3d)}
+.inn{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(40px,5vw,80px);align-items:start}
+#wheel{display:block;width:100%;max-width:460px;margin:20px auto 0}#wheel{--mark:light-dark(#aab4dc,#56608f)}#wheel g{cursor:pointer;outline:none}#wheel g:focus-visible circle{stroke:var(--ink);stroke-width:4.5}#wheel text{font-weight:600;font-size:15px;pointer-events:none}
+.idea{border-top:2px solid var(--ink);padding:22px 0 34px}.idea p{margin-top:10px}.idea:last-child{padding-bottom:0}
+.idea svg{display:block;width:100%;max-width:300px;margin-bottom:18px}
+@media(min-width:961px){#ag,#ag .fl{flex:1;display:flex;flex-direction:column}#ag .fl button{flex:1;font-size:18px;padding-left:36px;display:block}#ag .fl button::before{top:calc(50% - 5.5px)}#ag .fl button:not(:last-child)::after{top:calc(50% + 8px);bottom:calc(-50% + 8px)}}
+@media(min-width:760px){dialog .fl{grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:0 16px}dialog .fl button{padding:32px 0 8px}dialog .fl button::before{left:3px;top:8px}dialog .fl button:not(:last-child)::after{left:14px;right:-19px;top:12.5px;bottom:auto;width:auto;height:2px}.say{min-height:5em}}
+@media(max-width:760px){.dcol,.inn{grid-template-columns:minmax(0,1fr)}}
+.cv{padding:clamp(8px,2vw,24px);display:grid;gap:clamp(8px,2vw,24px);background:light-dark(#dfe5f7,#1a2140)}.cv img{display:block;width:100%;height:auto;background:#fff;border-radius:4px}.dbtn{display:flex;gap:10px;flex:none}.dbtn a{border:0;background:#fff;color:#16309e;border-radius:99px;min-height:44px;padding:0 18px;font-weight:600;display:inline-flex;align-items:center;text-decoration:none}
+@media(max-width:380px){header a[href="#innovation"]{display:none}}
+@media(max-width:520px){.dtop:has(.dbtn a){flex-wrap:wrap}}
+</style></head><body>
+
+<header class="field" id="hd"><div class="in">
+<div><a href="#data">Data</a><a href="#ai">AI</a><a href="#delivery">Delivery</a><a href="#innovation">Innovation</a></div>
+<a id="nm" href="#top">Ashish Bachuwar</a>
+<div><a class="wide" href="#experience">Experience</a><a href="#resume">Resume</a><a href="https://www.linkedin.com/in/ashkb">LinkedIn</a></div></div></header>
+
+<main id="top">
+<section class="band field hero"><div class="in">
+<div class="who"><h1 id="big">Ashish Bachuwar</h1>
+<p><b>Senior Data Engineer</b><br>Data pipelines and AI systems, built for scale and led through to launch.</p></div>
+<div class="stage" id="stage">
+<div><div id="lab">Data latency</div><div id="val">60 minutes</div>
+<div class="seg" role="group" aria-label="Compare"><button id="b0" aria-pressed="false">Before</button><button id="b1" aria-pressed="true">After</button></div>
+<p id="txt"></p></div>
+<div><canvas id="dots" role="img" aria-label="Dot chart comparing before and after"></canvas><p id="unit"></p></div></div>
+<div id="tabs" role="group" aria-label="Choose a result"></div>
+<button id="tour">Pause the tour</button>
+</div></section>
+
+<section class="band" id="data"><div class="in">
+<div class="head"><h2>Data engineering, from raw source to decision</h2><p class="soft">Four pieces of work at Meta, in the order the data travels. Point at a step to follow it.</p></div>
+<canvas id="flow" aria-hidden="true"></canvas>
+<ol class="steps" id="steps">
+<li><span>Ingest</span><h3>One less thing to break</h3><p>An AWS RDS ingestion pipeline into Meta's CI/CD that removed a REST API dependency. Built with the Cloud Foundation, Infra and Enterprise teams, and ready 1.5 months early.</p><p class="tool">AWS RDS, CI/CD</p><button class="how" data-d="rds">How it works</button></li>
+<li><span>Process</span><h3>Batch to near-real-time</h3><p>Hive batch pipelines migrated to near-real-time ones, cutting data latency by about 95%.</p><p class="tool">Python, Spark, SQL, Hive</p><button class="how" data-d="nrt">How it works</button></li>
+<li><span>Serve</span><h3>A dashboard that opens at once</h3><p>An automated, scalable PySpark ETL pipeline behind the dashboard made it load 24x faster.</p><p class="tool">PySpark, ETL automation</p><button class="how" data-d="dash">How it works</button></li>
+<li><span>Decide</span><h3>One view for leadership</h3><p>3 AI-metric, 5+ org-level and 10+ team-level dashboards, covering 17+ AI initiatives and the trends behind release decisions.</p><p class="tool">Dashboards, scheduled ETL jobs</p><button class="how" data-d="lead">How it works</button></li></ol>
+</div></section>
+
+<section class="band" id="ai" style="padding-top:0"><div class="in">
+<div class="head"><h2>AI engineering for software teams</h2><p class="soft">Search, agents and classifiers built at Meta. Open any of them to see the design and the trade-offs.</p></div>
+<div class="demo">
+<div class="pan"><h3>Search code by meaning</h3><p>I built semantic code search for Meta's largest repo with CodeSage Large v2 embeddings and FAISS. Engineers ask in plain English, and code discovery is 40% faster.</p>
+<canvas id="ivf" role="img" aria-label="Simulation of a vector search that checks only the nearest cells"></canvas>
+<div class="ctl"><label for="np">Cells searched <input id="np" type="range" min="1" max="16" value="2"><span id="npv">2 of 16</span></label></div>
+<div class="read"><div><b id="cmp"></b><span>of the vectors compared</span></div><div><b id="rec"></b><span>of the true top 10 found</span></div></div>
+<p class="small soft">This is the speed and accuracy trade-off behind vector search, running live on 600 random points. Searching more cells finds more, and costs more. Click the map to move the query. The real vectors have 2,048 dimensions.</p><button class="how" data-d="search">How it works</button></div>
+<div class="pan"><h3>Find why a release failed</h3><p>I built a multi-agent system that shows engineers where a release failed and why, in under 2 minutes. Teams ship fixes 17% faster, and it is now scaling to 25+ AR and VR teams.</p>
+<div id="ag"></div><button class="how" data-d="agent">How it works</button></div></div>
+<div class="nums">
+<div><div class="fig" data-n="5" data-a="&lt; " data-z=" s">&lt; 5 s</div><p>for an answer from the conversational agent I built into a leadership dashboard.</p><button class="how" data-d="chat">How it works</button></div>
+<div><div class="fig" data-n="2.7" data-z="x">2.7x</div><p>less manual tagging, with a multi-label classifier for Meta's CI/CD pipelines.</p><button class="how" data-d="tag">How it works</button></div>
+<div><div class="fig" data-n="22" data-z="%">22%</div><p>of untracked TODOs eliminated by a scanner and a fine-tuned Llama 3 model.</p><button class="how" data-d="todo">How it works</button></div>
+<div><div class="fig" data-n="0.3" data-z="%">0.3%</div><p>of engineering-years saved across AR and VR by a release recovery system I co-developed.</p><button class="how" data-d="rec">How it works</button></div></div>
+</div></section>
+
+<section class="band peach" id="delivery"><div class="in">
+<div class="head"><h2>Program delivery across teams and countries</h2><p>I plan the work, clear the blockers and stay with it through launch.</p></div>
+<div class="two">
+<div><h3>AR Wearables releases</h3><p>Meta (Insight Global)</p>
+<div class="tr"><div>SLA compliance<b>73% to 97%</b></div><div class="bar" style="--from:73%;--to:97%"><i></i><u></u></div><p>39 of 40 cross-team blockers resolved ahead of the September 2026 release, with clear priorities, owners and timelines.</p></div>
+<div class="tr"><div>Time to production<b>9 of 10 months</b></div><div class="bar" style="--to:90%"><i></i></div><p>4+ features delivered ahead of plan, leading SAFe release trains across infrastructure, product engineering, release and QA.</p></div>
+<div class="tr"><div>Release time, key components<b>~15% shorter</b></div><div class="bar" style="--to:85%"><i></i></div><p>Reviewed 20+ incidents and around 45 failure cases with product and infrastructure teams, then cut the release-gating tests to match.</p><button class="how" data-d="gates">How it works</button></div></div>
+<div><h3>Klarna, across four markets</h3><p>Mphasis, FinTech and banking</p>
+<div class="tr"><div>Klarna Card, US and UK<b>11 weeks</b></div><div class="bar wk" style="--to:100%"><i></i></div><p>From an all-at-once plan to an incremental launch across 4 product teams.</p><button class="how" data-d="card">How it works</button></div>
+<div class="tr"><div>Holiday hires against need<b>120 of 100</b></div><div class="bar" style="--from:83.3%;--to:100%"><i></i><u></u></div><p>Planned 20 more than the US peak needed, and cut onboarding from 2 weeks to 1.</p></div>
+<div class="tr"><div>Vendor partners led<b>1 to 4</b></div><div class="bar" style="--from:25%;--to:100%"><i></i><u></u></div><p>A data-backed UK business case led the client to expand my scope to every vendor, across the US, UK, Australia and EU. Client satisfaction rose 14%.</p></div></div>
+</div></div></section>
+
+<section class="band tint" id="innovation"><div class="in">
+<div class="head"><h2>Innovation and ideas</h2><p>New ideas I started, and the people I brought together to make them work.</p></div>
+<div class="inn">
+<div><h3>Kaizen program at Mphasis</h3><p style="margin-top:10px">I started, set up and led a Kaizen program. I formed small brainstorming groups with people from different global teams, so the ideas came from everyone and not only from me. Sessions with the team and clients raised team productivity by 7% in the first month.</p>
+<svg id="wheel" viewBox="0 0 460 400" aria-label="The Kaizen cycle"></svg><p id="kz" class="say" style="max-width:none"></p></div>
+<div>
+<div class="idea"><svg viewBox="0 0 300 130" aria-hidden="true"><path d="M52 30H248Q276 30 276 58V76Q276 104 248 104H190Q174 104 166 90L160 80Q150 66 140 80L134 90Q126 104 110 104H52Q24 104 24 76V58Q24 30 52 30Z" fill="none" stroke="var(--blue)" stroke-width="5"/><path d="M24 60H4M276 60H296" stroke="var(--blue)" stroke-width="5" stroke-linecap="round"/><g fill="var(--blue)"><circle cx="78" cy="67" r="4"/><circle cx="92" cy="67" r="4"/><circle cx="106" cy="67" r="4"/><circle cx="194" cy="67" r="4"/><circle cx="208" cy="67" r="4"/><circle cx="222" cy="67" r="4"/></g></svg>
+<h3>AR connectivity idea</h3><p>I'm working on an idea in AR connectivity, and I'm its sole inventor. It is still in progress, so the details stay confidential for now.</p></div>
+<div class="idea"><h3>Virtual trial room at Amazon</h3><p>I came up with the idea of a virtual trial room, scoped it as a new project, wrote the one-page business case, won leadership support and pitched it into development.</p></div>
+</div></div></div></section>
+
+<section class="band" id="experience"><div class="in">
+<div class="head"><h2>Experience</h2><p class="soft">9+ years across data, AI, FinTech and large-scale training and operations.</p></div>
+<div id="gantt"></div><ul id="exp"></ul></div></section>
+
+<section class="band" id="skills" style="padding-top:0"><div class="in">
+<div class="head"><h2>Skills</h2></div><dl id="skl"></dl>
+<div class="edu"><div><h3>Education</h3><p>M.Sc. in Data Analytics and Visualization, Yeshiva University, Katz School of Science and Health, New York. 4.0 GPA and the Academic Excellence Award.</p></div>
+<div><h3>Certifications</h3><ul><li>Agentic AI with Python, Vanderbilt University</li><li>AWS Certified Cloud Practitioner, Amazon</li><li>Project Management, Google</li><li>Data Science, IIITB</li></ul></div></div></div></section>
+</main>
+
+<dialog id="dlg" aria-labelledby="dt"></dialog>
+<footer class="band field" id="contact"><div class="in"><h2>Let's talk</h2><p>ashish.b0393@gmail.com</p>
+<div class="links"><a class="go" href="#resume">View resume</a><a class="go alt" href="https://www.linkedin.com/in/ashkb">LinkedIn</a><a class="go alt" href="mailto:ashish.b0393@gmail.com">Email me</a></div></div></footer>
+
+<script>{
+const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const fit=c=>{const d=Math.min(devicePixelRatio||1,2),w=c.clientWidth,h=c.clientHeight;c.width=w*d;c.height=h*d;const g=c.getContext('2d');g.setTransform(d,0,0,d,0,0);return[g,w,h]};
+
+/* results: n0 and n1 are dots lit before and after, out of max */
+const dur=m=>{const h=Math.floor(m/60),r=m%60;return h?`${h} h${r?` ${r} min`:''}`:`${r} min`};
+const R=[
+{t:'Data latency',s:'1 to 2 days, now 60 min',a:'1 to 2 days',b:'60 minutes',n0:288,n1:6,dim:144,f:n=>`${Math.round(n/6)} hours`,x:"Moved Meta's Hive batch jobs to near-real-time pipelines.",u:'Each dot is 10 minutes of waiting. The paler half is the second day.',h:(i,on)=>`${dur((i+1)*10)} of waiting: ${on?'still there':'gone'}`},
+{t:'Dashboard load',s:'2+ minutes, now 5 s',a:'2+ minutes',b:'5 seconds',n0:120,n1:5,f:n=>`${Math.round(n)} seconds`,x:'Automated a scalable PySpark ETL pipeline behind the dashboard.',u:'Each dot is one second of loading.',h:(i,on)=>`Second ${i+1}: ${on?'loading':'already open'}`},
+{t:'Release diagnosis',s:'Hours, now under 2 min',a:'Hours',b:'< 2 minutes',n0:120,n1:2,f:n=>`${Math.round(n)} minutes`,x:'Built an AI agent that shows engineers where a release failed and why.',u:'Each dot is one minute. “Hours” is drawn as two hours.',h:(i,on)=>`Minute ${i+1}: ${on?'finding the cause':'already working on the fix'}`},
+{t:'Data reliability',s:'85%, now 100%',a:'85%',b:'100%',n0:85,n1:100,f:n=>`${Math.round(n)}%`,x:'Designed an AWS RDS ingestion pipeline without the REST API dependency.',u:'Each dot is one percent.',h:(i,on)=>`Percent ${i+1}: ${on?'reliable':'not reliable yet'}`},
+{t:'Release-gating tests',s:'347, now 80',a:'347 tests',b:'80 tests',n0:347,n1:80,f:n=>`${Math.round(n)} tests`,x:'Reviewed failures with product and infrastructure teams to keep the tests that matter.',u:'Each dot is one test a release had to pass.',h:(i,on)=>`Test ${i+1}: ${on?'must pass before release':'no longer holds up a release'}`},
+{t:'Klarna Card signups',s:'1.4M against 500K',a:'500K',b:'1.4M',n0:100,n1:280,f:n=>n<200?`${Math.round(n*5)}K`:`${(n*5/1000).toFixed(1)}M`,x:'Launched the physical card in the US and UK in 11 weeks at Mphasis.',u:'Each dot is 5,000 waitlist signups. Before is the forecast, after is the result.',h:(i,on)=>`${((i+1)*5000).toLocaleString('en-US')} signups: ${on?'reached':'not reached'}`}];
+let cur=0,side=1,shown=0,dots=[],G,W,H,cell=20,pit=20,rows=1,mx=-1e3,my=-1e3,moving=false,hot=-1;
+const cv=$('dots');
+const size=()=>{const r=R[cur],n=Math.max(r.n0,r.n1);[G,W,H]=fit(cv);cell=4;for(let s=64;s>4;s-=.5){const k=Math.floor(H/s);if(k&&Math.ceil(n/k)*s<=W){cell=s;break}}rows=Math.min(n,Math.floor(H/cell));pit=Math.min(W/Math.ceil(n/rows),cell*1.5);
+ dots=Array.from({length:n},(_,i)=>({x:Math.floor(i/rows)*pit+pit/2,y:(i%rows)*cell+cell/2,v:dots[i]?.v??0,m:0}))};
+const mix=(a,b,k)=>a.map((v,i)=>Math.round(v+(b[i]-v)*k)).join();
+let warm=0;
+const frame=()=>{const r=R[cur],goal=side?r.n1:r.n0;let busy=false;
+ const d=goal-shown;if(Math.abs(d)>.4){shown+=Math.sign(d)*Math.max(Math.abs(d)*.05,.35);if((goal-shown)*d<0)shown=goal;busy=true}else shown=goal;
+ warm+=((side?0:1)-warm)*.07;if(Math.abs((side?0:1)-warm)>.01)busy=true;else warm=side?0:1;
+ $('val').textContent=shown===goal?(side?r.b:r.a):r.f(shown);
+ const c=mix([255,255,255],[255,178,148],warm);G.clearRect(0,0,W,H);
+ dots.forEach((p,i)=>{const on=i<shown,t=on?1:0,near=Math.max(0,1-Math.hypot(p.x-mx,p.y-my)/(cell*3+16));
+  p.v+=(t-p.v)*.2;p.m+=(near-p.m)*.25;if(Math.abs(t-p.v)>.01||Math.abs(near-p.m)>.01)busy=true;
+  const q=cell*(.17+.21*p.v+.1*p.m),al=(.22+.78*p.v)*(r.dim&&i>=r.dim&&on?.6:1);
+  G.fillStyle=`rgba(${c},${Math.min(1,al+p.m*.15)})`;G.beginPath();G.arc(p.x,p.y,q,0,7);G.fill()});
+ moving=busy;if(busy)requestAnimationFrame(frame)};
+const wake=()=>{if(!moving){moving=true;requestAnimationFrame(frame)}};
+const words=()=>{const r=R[cur];$('lab').textContent=r.t;$('txt').textContent=r.x;$('unit').textContent=r.u;$('b0').setAttribute('aria-pressed',!side);$('b1').setAttribute('aria-pressed',!!side);
+ cv.setAttribute('aria-label',`${r.t}: ${r.a} before, ${r.b} after`);[...$('tabs').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===cur))};
+const flip=s=>{side=s;words();if(calm){shown=s?R[cur].n1:R[cur].n0;warm=s?0:1;dots.forEach((p,i)=>p.v=i<shown?1:0)}wake()};
+let late=0;
+const show=i=>{cur=i;clearTimeout(late);shown=R[i].n0;size();if(calm)flip(1);else{flip(0);late=setTimeout(()=>flip(1),1300)}};
+$('tabs').innerHTML=R.map((r,i)=>`<button data-i="${i}"><i></i><b>${r.t}</b>${r.s}</button>`).join('');
+let tour=!calm,held=false,inView=true,next=0;
+const lab=()=>$('tour').textContent=tour?'Pause the tour':'Play the tour';
+const stop=()=>{tour=false;lab()};
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(b){stop();show(+b.dataset.i)}};
+for(const s of[0,1])$('b'+s).onclick=()=>{stop();clearTimeout(late);flip(s)};
+$('tour').onclick=()=>{tour=!tour;next=0;lab();if(tour)show((cur+1)%R.length)};
+$('stage').onpointerenter=()=>held=true;$('stage').onpointerleave=()=>held=false;
+setInterval(()=>{if(!tour||held||!inView||document.hidden)return;if((next+=250)>=6500){next=0;show((cur+1)%R.length)}},250);
+cv.onpointermove=e=>{const b=cv.getBoundingClientRect();mx=e.clientX-b.left;my=e.clientY-b.top;const i=Math.floor(mx/pit)*rows+Math.min(rows-1,Math.floor(my/cell)),ok=my<rows*cell&&i>=0&&i<dots.length;hot=ok?i:-1;$('unit').textContent=ok?R[cur].h(i,i<shown):R[cur].u;wake()};
+cv.onpointerleave=()=>{mx=my=-1e3;hot=-1;$('unit').textContent=R[cur].u;wake()};
+const ro=new ResizeObserver(()=>{if(cv.clientWidth!==W||cv.clientHeight!==H){size();wake()}});
+lab();show(0);ro.observe(cv);
+const io=new IntersectionObserver(e=>{inView=e[0].isIntersecting});io.observe($('stage'));
+const io2=new IntersectionObserver(e=>$('hd').classList.toggle('past',!e[0].isIntersecting),{rootMargin:'-64px 0px 0px'});io2.observe($('big'));
+
+/* flow: scattered dots on the left settle into bars of a chart on the right */
+const fc=$('flow'),P=Array.from({length:110},(_,i)=>({x:i/110,s:(i*.618)%1,l:i%5}));let F,fw,fh,step=-1,fs=false;
+const flow=()=>{const css=getComputedStyle(document.documentElement),bl=css.getPropertyValue('--blue'),e=document.createElement('i');[F,fw,fh]=fit(fc);e.style.color='var(--blue)';fc.after(e);const blue=getComputedStyle(e).color;e.style.color='var(--pale)';const pale=getComputedStyle(e).color;e.remove();return[blue,pale]};
+let ink=flow();
+const paint=()=>{F.clearRect(0,0,fw,fh);const end=fw>600?.86:.8,wide=fw*end;
+ for(const p of P){const k=Math.min(1,Math.max(0,(p.x-.12)/.42)),e=k*k*(3-2*k),y0=.06+.88*p.s,y1=.2+.15*p.l,q=Math.floor(p.x*end*4),on=step<0||step===q;
+  F.globalAlpha=Math.min(1,p.x*12);F.fillStyle=on&&(step>=0||e>.5)?ink[0]:ink[1];F.beginPath();F.arc(p.x*wide,(y0+(y1-y0)*e)*fh,step===q&&step>=0?5.5:4,0,7);F.fill()}
+ F.globalAlpha=1;F.fillStyle=step<0||step===3?ink[0]:ink[1];[.45,.62,.55,.8,1].forEach((v,l)=>{const bw=(fw-wide)*v-10;F.beginPath();F.roundRect(wide+10,(.2+.15*l)*fh-fh*.045,Math.max(4,bw),fh*.09,4);F.fill()})};
+const run=()=>{if(fs&&!calm){for(const p of P){p.x+=step>=0&&Math.floor(p.x*3.44)===step?.0028:.0014;if(p.x>1)p.x-=1}paint();requestAnimationFrame(run)}};
+paint();const io3=new IntersectionObserver(e=>{const v=e[0].isIntersecting;if(v&&!fs){fs=true;run()}else fs=v});io3.observe(fc);
+const reflow=()=>{ink=flow();paint()};const ro2=new ResizeObserver(reflow);ro2.observe(fc);
+const mo=new MutationObserver(()=>{reflow();map()});mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+matchMedia('(prefers-color-scheme:dark)').addEventListener('change',reflow);
+[...$('steps').children].forEach((li,i)=>{li.onpointerenter=()=>{step=i;paint()};li.onpointerleave=()=>{step=-1;paint()}});
+
+const D={
+rds:{n:'RDS ingestion pipeline',s:'Data reliability from 85% to 100%, delivered 1.5 months early',
+f:[['AWS RDS','The relational database where the data starts.'],['Ingestion pipeline','Moves the data directly. The REST API that used to sit in this path is gone, and a point of failure went with it.'],['Quality checks','Automated checks run as part of CI/CD, so a bad load is stopped before anyone uses it.'],['Meta CI/CD data','Teams read one dependable copy.']],
+b:['Designed and built the pipeline from AWS RDS into Meta’s CI/CD','Removed the REST API dependency','Put automated data quality checks into the pipeline','Worked with the Cloud Foundation, Infra and Enterprise teams'],
+t:[['API or direct ingestion','An API hides the source schema, but brings its own limits, timeouts and outages. Direct ingestion removes those, and makes schema changes and access rules the pipeline’s job.'],['Why one less hop matters','Steps in a row multiply. Three steps that each work 95% of the time all work together only about 86% of the time.'],['Safe retries','A load that runs twice must leave the same result as a load that runs once, or every retry creates duplicates.']]},
+nrt:{n:'Batch to near-real-time',s:'Data latency from 1 to 2 days down to 60 minutes',
+f:[['New data','Arrives all day, not once a day.'],['Spark jobs','Process new data through the day in place of one daily Hive run.'],['Ready tables','Cleaned and joined with SQL, ready to query.'],['Dashboards and agents','Read data that is about an hour old, not a day or two.']],
+b:['Migrated Hive batch pipelines to near-real-time pipelines','Wrote the processing in Python, Spark and SQL','Cut latency by about 95%'],
+t:[['Where the wait comes from','The age of data is the wait for the next run plus the run itself. A daily job can be a day late before it starts, so faster hardware alone cannot fix it.'],['Late and repeated records','Shorter runs meet more late data. Merging on a key and reprocessing a short recent window keeps totals right.'],['How fresh is fresh enough','More frequent runs cost more and create many small files. The right interval is the slowest one that still serves the decision.']]},
+dash:{n:'A 24x faster dashboard',s:'Load time from 2+ minutes to 5 seconds',
+f:[['Source tables','Too slow to query live: the dashboard took over 2 minutes.'],['PySpark ETL','Joins and aggregates ahead of time, and copes with schemas that change.'],['Summary tables','Hold the result, ready to read.'],['Dashboard','Reads a small result, so it opens in seconds.']],
+b:['Built and automated a scalable ETL pipeline with Python, Spark, SQL and Hive','Designed it to support dynamic schemas'],
+t:[['Work on read or on write','Computing when someone opens the page is always current but slow. Computing ahead is fast, and only as fresh as the last run.'],['Choosing the grain','Summaries that are too coarse block follow-up questions. Too fine, and the speed is lost.'],['Changing schemas','Adding a column should not break the job. Removing or retyping one should fail loudly.']]},
+lead:{n:'Dashboards for leadership',s:'17+ AI initiatives in one view',
+f:[['AI initiatives','Usage and productivity data from 17+ efforts.'],['ETL workflows','Built in a Spark notebook platform similar to Databricks, then moved into scheduled production jobs.'],['Three levels','3 AI-metric, 5+ org-level and 10+ team-level dashboards.'],['Release decisions','Leaders see the trend before they decide.']],
+b:['Delivered all three levels on scalable ETL workflows','Took prototypes to scheduled production jobs'],
+t:[['One definition per metric','If two dashboards compute a number separately, they will disagree one day. Define it once, upstream.'],['Right detail for the reader','A leader needs the trend and the exception. A team needs the rows behind them.'],['Activity is not impact','Counting use of an AI tool is easy. Showing that work got faster needs a baseline from before.']]},
+search:{n:'Semantic code search',s:'Code discovery 40% faster on Meta’s largest repo',
+f:[['Code','Meta’s largest repository is the source to search.'],['CodeSage Large v2','An open 1.3-billion-parameter encoder that turns code into vectors of 2,048 numbers each.'],['FAISS index','Stores the vectors and finds the nearest ones quickly.'],['Plain-English question','Goes through the same model, so questions and code can be compared directly.'],['Closest code','The nearest vectors come back as results, even when no words match.']],
+b:['Built the pipeline end to end','Used CodeSage Large v2 embeddings and a FAISS vector index','Let engineers search in natural language'],
+t:[['How to split the code','Whole files blur many ideas into one vector. Functions stay precise, but lose the context around them.'],['Exact or approximate','A flat index compares everything and never misses. A partitioned index checks a few cells, and can miss a match that sits just across a border.'],['Keeping it current','Code changes all day. Re-embedding only what changed is far cheaper than rebuilding the index.'],['Knowing it works','A fixed set of real questions with known answers shows whether the right code is in the top results after each change.']],
+m:[['Full precision (Flat)',81.9],['One byte per number (SQ8)',20.5],['64-byte codes (PQ)',.64]]},
+agent:{n:'AI release agent',s:'Release diagnosis from hours to under 2 minutes, fixes 17% faster',
+f:[['Release signals','What happened during the release, gathered in one place.'],['Triage agents','Several LLM-based agents share the work of narrowing down the failure.'],['Evals and guardrails','Check the output before an engineer relies on it.'],['Where and why','The engineer gets the failing point and the likely cause, and decides what to do.']],
+b:['Built the LLM-based multi-agent triage system','Built evals and guardrails for it','Took it to engineers who now use it, and began scaling it to 25+ AR and VR teams'],
+t:[['One agent or several','Separate agents are easier to test and to fix. Each handover adds time and one more place to lose context.'],['Trust','An answer should point to its evidence. “I don’t know” is better than a confident wrong cause.'],['Testing an agent','Replay past failures with known causes, and compare every new version on the same set before it ships.']]},
+chat:{n:'Conversational dashboard agent',s:'Answers in under 5 seconds',
+f:[['Question','Asked in plain language inside the dashboard.'],['Agent','Works out what is being asked.'],['Near-real-time data','The same ETL tables that feed the charts.'],['Answer','Back in under 5 seconds.']],
+b:['Built the agent into a leadership dashboard','Connected it to near-real-time ETL data'],
+t:[['Same source as the charts','If the agent and the chart use different data, people stop trusting both.'],['Speed','Most of the time goes to the model and the query, so prepared tables matter as much as the model.'],['Access','An agent must only answer with data that the person asking is allowed to see.']]},
+tag:{n:'Multi-label classifier',s:'2.7x less manual tagging in CI/CD',
+f:[['CI/CD item','Needs one or more tags.'],['Classifier','A multi-label model, because more than one tag can be right.'],['Tags','Applied without someone typing them.']],
+b:['Built the multi-label model with engineers','Applied it to Meta’s CI/CD pipelines'],
+t:[['Multi-label, not multi-class','Each tag gets its own yes or no, so each tag can have its own threshold.'],['Rare tags','Overall accuracy hides them. Precision and recall for each tag show what is really happening.'],['Unsure cases','Sending low-confidence items to a person keeps quality up and gives new training examples.']]},
+todo:{n:'TODO triage with Llama 3',s:'22% of untracked TODOs eliminated',
+f:[['Codebase scan','A Python script finds TODO comments.'],['Fine-tuned Llama 3','Classifies each one.'],['Priority','Ranks what should be handled first.'],['Tracked work','Forgotten notes become visible.']],
+b:['Wrote the scanner in Python','Used a fine-tuned Llama 3 model to classify and prioritize'],
+t:[['Fine-tune or prompt','A prompt is quicker to start. Fine-tuning gives steadier labels on a narrow, repeated task.'],['Let code do the simple part','Finding a TODO needs a scan, not a model. The model is used only where judgment is needed.'],['Avoiding noise','A long list nobody reads is no better than none, so ranking matters more than finding.']]},
+rec:{n:'Release recovery system',s:'0.3% of engineering-years saved across AR and VR',
+f:[['Critical failure','A release stops.'],['AI failure analysis','Surfaces the likely root cause.'],['Automated recovery','Gets the release moving again.'],['Engineers','See what happened and why.']],
+b:['Co-developed the automated recovery system','Included AI-driven failure analysis for root causes'],
+t:[['What is safe to automate','Steps that can be undone are good candidates. The rest should wait for a person.'],['Fixing or hiding','A recovery that always works can hide a fault that keeps returning, so every recovery should be counted.'],['Limits','A cap on attempts stops a recovery loop from making things worse.']]},
+gates:{n:'Fewer, better release gates',s:'Release-gating tests from 347 to 80, release time about 15% shorter',
+f:[['Evidence','20+ incidents and about 45 failure cases reviewed.'],['Each test','Does it need to block a release?'],['Agreement','Decided together with product and infrastructure teams.'],['80 gates','Key components release about 15% faster.']],
+b:['Reviewed the incidents and failure cases','Worked with product and infrastructure teams to agree on the cut'],
+t:[['What earns a place','A gate should catch real problems that nothing else catches. Slow tests that repeat each other do not.'],['Flaky tests','A test that fails at random teaches people to ignore failures.'],['Checking the decision','After a cut, watch what escapes to production. If something does, add the right test back.']]},
+card:{n:'Klarna Card launch',s:'1.4M waitlist signups against a 500K forecast, in 11 weeks',
+f:[['Customer data','Used to question the original all-at-once plan.'],['Incremental plan','Smaller releases in place of one waterfall launch.'],['4 product teams','Delivering in step.'],['US and UK','Launched in 11 weeks.']],
+b:['Replaced the waterfall plan with an incremental launch','Ran the launch across 4 product teams in two markets'],
+t:[['All at once or in steps','One big launch is simpler to announce. Steps show problems while they are still small.'],['When demand beats the forecast','A waitlist lets a launch go well without overloading the teams behind it.'],['Two markets','Rules and customer habits differ, so the plan needs shared parts and local parts.']]}};
+const steps=(el,f,auto)=>{el.innerHTML=`<div class="fl">${f.map((x,i)=>`<button aria-pressed="${!i}">${x[0]}</button>`).join('')}</div><p class="say" style="max-width:none">${f[0][1]}</p>`;
+ const bs=[...el.querySelectorAll('button')],go=i=>{bs.forEach((b,k)=>b.setAttribute('aria-pressed',k===i));el.lastElementChild.textContent=f[i][1]};let k=0,stop=!auto||calm;
+ bs.forEach((b,i)=>b.onclick=()=>{stop=true;go(i)});if(auto)setInterval(()=>{if(!stop&&!document.hidden&&!$('dlg').open&&!el.matches(':hover'))go(k=(k+1)%f.length)},3200)};
+steps($('ag'),D.agent.f,true);
+const keys=Object.keys(D),dlg=$('dlg');let from=null;
+const dive=k=>{const d=D[k],i=keys.indexOf(k),n=keys[(i+1)%keys.length];
+ dlg.innerHTML=`<div class="dtop"><div><h2 id="dt">${d.n}</h2><p>${d.s}</p></div><button id="dx">Close</button></div><div class="dbody"><h3>The design, step by step</h3><div id="df"></div>
+ <div class="dcol"><div><h3>What I did</h3><ul>${d.b.map(x=>`<li>${x}</li>`).join('')}</ul></div><div><h3>Engineering trade-offs</h3><dl>${d.t.map(x=>`<dt>${x[0]}</dt><dd>${x[1]}</dd>`).join('')}</dl></div></div>
+ ${d.m?`<div class="mem"><h3>What the index choice does to memory</h3><p class="soft">Worked example: 10 million vectors of 2,048 numbers. Not Meta’s volume.</p>${d.m.map(x=>`<div>${x[0]}<span>${x[1]} GB</span></div><i style="width:${x[1]/81.9*100}%"></i>`).join('')}</div>`:''}
+ <div class="dfoot"><p class="small soft">Internal names, schemas, volumes and code are left out.</p><div><button class="go" id="dn">Next: ${D[n].n}</button></div></div></div>`;
+ steps($('df'),d.f);$('dx').onclick=()=>dlg.close();$('dn').onclick=()=>dive(n);if(!dlg.open){dlg.showModal();document.documentElement.style.overflow='hidden'}dlg.scrollTop=0;$('dx').focus({preventScroll:true});try{history.replaceState(null,'','#dive-'+k)}catch{}};
+dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
+dlg.onclose=()=>{document.documentElement.style.overflow='';try{history.replaceState(null,'','#top')}catch{}from?.focus({preventScroll:true})};
+document.querySelectorAll('.how').forEach(b=>{b.setAttribute('aria-label','How it works: '+D[b.dataset.d].n);b.onclick=()=>{from=b;dive(b.dataset.d)}});
+/* the resume opens on the page; the PDF link shows only on the public site, where browsers can download it */
+const resume=()=>{const pub=/\.github\.io$/.test(location.hostname);
+ dlg.innerHTML=`<div class="dtop"><h2 id="dt">Resume</h2><div class="dbtn">${pub?'<a href="Ashish_Bachuwar_Resume.pdf" download>Download PDF</a>':''}<button id="dx">Close</button></div></div><div class="cv"><img src="resume-1.png" width="1615" height="2090" alt="Resume of Ashish Bachuwar, page 1: summary, impact, and work at Meta, SIDTech and Mphasis"><img src="resume-2.png" width="1615" height="2090" alt="Resume of Ashish Bachuwar, page 2: Mphasis, Karvy DigiConnect, Amazon, skills, certifications and education"></div>`;
+ $('dx').onclick=()=>dlg.close();if(!dlg.open){dlg.showModal();document.documentElement.style.overflow='hidden'}dlg.scrollTop=0;$('dx').focus({preventScroll:true})};
+document.querySelectorAll('a[href="#resume"]').forEach(a=>a.onclick=e=>{e.preventDefault();from=a;resume();try{history.replaceState(null,'','#resume')}catch{}});
+const byHash=()=>{if(location.hash==='#resume')return resume();const k=location.hash.replace('#dive-','');if(location.hash.startsWith('#dive-')&&D[k])dive(k)};addEventListener('hashchange',byHash);
+
+/* vector search simulation: 600 points, 16 k-means cells, compare only points in the nearest cells */
+let sd=11;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647,gau=()=>(rnd()+rnd()+rnd()-1.5)*.17;
+const hub=Array.from({length:9},()=>[.12+rnd()*.76,.14+rnd()*.72]),V=[];
+while(V.length<600){const c=hub[V.length%9],x=c[0]+gau(),y=c[1]+gau()*1.3;if(x>.02&&x<.98&&y>.03&&y<.97)V.push({x,y,c:0})}
+const d2=(a,b)=>(a.x-b.x)**2+(a.y-b.y)**2,near=(p,L)=>L.reduce((m,q,i)=>d2(p,q)<d2(p,L[m])?i:m,0);
+let C=V.filter((_,i)=>i%37===0).slice(0,16).map(p=>({x:p.x,y:p.y}));
+for(let k=0;k<14;k++){for(const p of V)p.c=near(p,C);C=C.map((c,i)=>{const m=V.filter(p=>p.c===i);return m.length?{x:m.reduce((s,p)=>s+p.x,0)/m.length,y:m.reduce((s,p)=>s+p.y,0)/m.length}:c})}for(const p of V)p.c=near(p,C);
+const ask=(q,n)=>{const cs=C.map((c,i)=>i).sort((a,b)=>d2(q,C[a])-d2(q,C[b])).slice(0,n),by=L=>[...L].sort((a,b)=>d2(q,a)-d2(q,b)).slice(0,10),pool=V.filter(p=>cs.includes(p.c)),best=by(V),got=by(pool);return{cs,pool,best,hit:best.filter(p=>got.includes(p))}};
+let Q={x:.5,y:.5};for(let i=0;i<400;i++){const q={x:.25+rnd()*.5,y:.25+rnd()*.5},h=ask(q,2).hit.length;if(h>=6&&h<=8){Q=q;break}}
+function map(){const c=$('ivf');if(!c.clientWidth)return;const[g,w,h]=fit(c),n=+$('np').value,a=ask(Q,n),pr=document.createElement('i'),col=v=>{pr.style.color=`var(${v})`;return getComputedStyle(pr).color};c.after(pr);
+ const blue=col('--blue'),pale=col('--pale'),hotc=col('--warm'),bg=col('--bg'),dot=(p,r,f)=>{g.fillStyle=f;g.beginPath();g.arc(p.x*w,p.y*h,r,0,7);g.fill()};pr.remove();
+ g.strokeStyle=blue;g.lineWidth=1.5;g.globalAlpha=.55;for(const i of a.cs){g.beginPath();g.moveTo(Q.x*w,Q.y*h);g.lineTo(C[i].x*w,C[i].y*h);g.stroke()}g.globalAlpha=1;
+ for(const p of V)if(!a.cs.includes(p.c))dot(p,2.6,pale);g.globalAlpha=.6;for(const p of a.pool)dot(p,3.2,blue);g.globalAlpha=1;
+ for(const p of a.best){const ok=a.hit.includes(p);dot(p,6.5,ok?blue:hotc);if(!ok)dot(p,3.5,bg)}
+ dot(Q,11,bg);dot(Q,8.5,col('--ink')||blue);g.fillStyle=blue;
+ $('npv').textContent=`${n} of 16`;$('cmp').textContent=Math.round(a.pool.length/6)+'%';$('rec').textContent=a.hit.length*10+'%'}
+$('np').oninput=map;$('ivf').onclick=e=>{const b=e.currentTarget.getBoundingClientRect();Q={x:(e.clientX-b.left)/b.width,y:(e.clientY-b.top)/b.height};map()};
+const ro3=new ResizeObserver(map);ro3.observe($('ivf'));
+
+/* Kaizen wheel */
+const K=[['Plan','Set a goal, find the waste in the process, and brainstorm the changes needed to reach the goal.'],['Do','Put the change in place.'],['Check','Measure the results and compare them with the goal.'],['Act','If it worked, make it the new standard. If it did not, adjust. Then begin the cycle again.']];
+const wheel=n=>{const cx=230,cy=200,R=138,at=a=>[cx+R*Math.cos(a),cy+R*Math.sin(a)],P=Math.PI;
+ const arc=i=>{const a=(i/2-.5)*P+.47,b=a+P/2-.99,[x1,y1]=at(a),[x2,y2]=at(b),on=i<n,c=`var(${on?'--blue':'--mark'})`,d=(b+.05)*180/P+90;return `<path d="M${x1} ${y1}A${R} ${R} 0 0 1 ${x2} ${y2}" fill="none" stroke="${c}" stroke-width="${on?6:4}" stroke-linecap="round"/><path d="M-10 -10L5 0L-10 10Z" fill="${c}" stroke="${c}" stroke-width="3" stroke-linejoin="round" transform="translate(${x2} ${y2}) rotate(${d})"/>`};
+ $('wheel').innerHTML=K.map((_,i)=>arc(i)).join('')
+ +K.map((k,i)=>{const[x,y]=at((i/2-.5)*P),o=i===n;return `<g tabindex="0" role="button" aria-label="${k[0]}" aria-pressed="${o}" data-i="${i}"><circle cx="${x}" cy="${y}" r="52" fill="var(${o?'--blue':'--bg'})" stroke="var(--blue)" stroke-width="2.5"/><text x="${x}" y="${y+7}" text-anchor="middle" fill="var(${o?'--bg':'--ink'})" style="font-size:20px">${k[0]}</text></g>`}).join('')
+ +`<text x="${cx}" y="${cy-4}" text-anchor="middle" fill="var(--ink)" style="font-size:26px;letter-spacing:-.03em">Kaizen</text><text x="${cx}" y="${cy+20}" text-anchor="middle" fill="var(--soft)" style="font-weight:400">small steps, repeated</text>`;$('kz').textContent=K[n][1]};
+let kn=0,kstop=calm;wheel(0);const pick=e=>{const g=e.target.closest('g[data-i]');if(!g)return;kstop=true;wheel(kn=+g.dataset.i);$('wheel').querySelector(`[data-i="${kn}"]`).focus({preventScroll:true})};
+$('wheel').onclick=pick;$('wheel').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(e)}};setInterval(()=>{if(!kstop&&!document.hidden&&!$('wheel').matches(':hover')&&!$('wheel').contains(document.activeElement))wheel(kn=(kn+1)%4)},3400);
+
+/* numbers and bars move once, when they come into view; the final values are already in the page */
+const roll=el=>{const n=+el.dataset.n,d=n%1?1:0,t0=performance.now(),go=t=>{const k=Math.min(1,(t-t0)/1100),e=1-(1-k)**3;el.textContent=(el.dataset.a||'')+(n*e).toFixed(d)+el.dataset.z;if(k<1)requestAnimationFrame(go)};requestAnimationFrame(go)};
+if(!calm){const io4=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io4.unobserve(e.target);const t=e.target;if(t.dataset.n)roll(t);else{t.classList.add('wait');t.offsetWidth;t.classList.add('anim');requestAnimationFrame(()=>requestAnimationFrame(()=>t.classList.remove('wait')))}}),{threshold:.6});
+document.querySelectorAll('.fig[data-n],.tr').forEach(e=>io4.observe(e))}
+
+/* years are fractions: Sep 2024 is 2024 + 8/12; end months are inclusive */
+const J=[[2024.667,2026.98,0,'Sep 2024 – Present','Meta (Insight Global)','Data Engineer III (Senior Data Engineer)','New York, USA','Near-real-time pipelines, AI search and agents, leadership dashboards, and release delivery for AR Wearables.'],
+[2024,2024.417,0,'Jan 2024 – May 2024','SIDTech Corp','Data Analyst (Internship)','New York, USA','A Random Forest model that improved revenue prediction accuracy by 7%, gap analysis in Snowflake and Python, and Tableau and Power BI dashboards.'],
+[2019.583,2023,0,'Aug 2019 – Dec 2022','Mphasis','Assistant Manager – Process Training (FinTech & Banking)','Pune, India','End-to-end delivery for Klarna: scope, budgets, headcount forecasts and vendor performance. Redesigned a tagging tool that cut customer wait time by 8% and improved data quality by 19%.'],
+[2019.167,2019.583,0,'Mar 2019 – Jul 2019','Karvy DigiConnect','Senior Officer - Process Training','Hyderabad, India','Took new-hire batches into production, and turned static weekly reports into interactive Tableau dashboards that lifted stakeholder engagement by 6%.'],
+[2015.583,2018.833,0,'Aug 2015 – Oct 2018','Amazon','CS Training Specialist','Hyderabad, India','Set hiring and training standards for a new site and onboarded 400+ people, helping it become one of India’s top 5 revenue generators within 3 years. Ran 50+ technical interviews, and raised user retention by 7%.'],
+[2023,2024.417,1,'Jan 2023 – May 2024','Yeshiva University','M.Sc. in Data Analytics and Visualization','New York, USA','Coursework in machine learning, agentic AI, data architecture and product management.']];
+const at=y=>(y-2015)/12*100;
+$('gantt').innerHTML=Array.from({length:12},(_,i)=>`<span style="left:${i/12*100}%">${2015+i}</span>`).join('')+J.map((j,i)=>`<a href="#j${i}" data-i="${i}" title="${j[4]}, ${j[3]}" aria-label="${j[4]}, ${j[3]}" style="left:${at(j[0])}%;width:${at(j[1])-at(j[0])}%;top:${j[2]?48:6}px${j[1]-j[0]<1?';padding:0':''}">${j[1]-j[0]<1?'':['Meta','','Mphasis','','Amazon','M.Sc.'][i]}</a>`).join('');
+$('exp').innerHTML=J.map((j,i)=>`<li id="j${i}" data-i="${i}"><div class="soft">${j[3]}<br>${j[6]}</div><div><h3>${j[4]}</h3><div>${j[5]}</div></div><p>${j[7]}</p></li>`).join('');
+for(const b of[$('gantt'),$('exp')]){b.onpointerover=e=>{const i=e.target.closest('[data-i]')?.dataset.i;document.querySelectorAll('#gantt a,#exp li').forEach(x=>x.classList.toggle('on',x.dataset.i===i))};b.onpointerleave=()=>document.querySelectorAll('#gantt .on,#exp .on').forEach(x=>x.classList.remove('on'))}
+$('skl').innerHTML=[['Data engineering','ETL/ELT, batch and streaming pipelines, data modeling, warehousing, data quality, governance'],
+['Big data','Apache Spark, PySpark, Spark SQL, Kafka, Flink, Hive, Hadoop, Apache Iceberg, HBase'],
+['Cloud','AWS (S3, RDS, Glue, EMR, Redshift, Lambda, Kinesis), GCP (BigQuery, Dataproc, Dataflow), Databricks, Snowflake'],
+['AI and machine learning','LLMs, AI agents, RAG, fine-tuning, embeddings, vector search (FAISS), LangChain, BERT-based models'],
+['Languages and databases','Python, SQL, Scala, R, PHP, PostgreSQL, MySQL, Oracle'],
+['DevOps and orchestration','Apache Airflow, dbt, Informatica, Docker, Kubernetes, Terraform, GitHub Actions'],
+['Dashboards','Tableau, Power BI, advanced Excel (VBA)'],
+['Program delivery','Agile, Scrum, SAFe, PI planning, risk, vendor and budget management, Jira, Confluence, Asana']
+].map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('');
+byHash();
+}</script></body></html>
